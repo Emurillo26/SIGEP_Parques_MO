@@ -1,0 +1,21 @@
+<?php
+// =====================================================================
+//  Elimina una ubicación de basureros
+// =====================================================================
+
+require_once __DIR__ . '/config/db.php';
+require_once __DIR__ . '/includes/auth.php';
+requireLogin();
+verificar_csrf();
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') { header('Location: basureros.php'); exit; }
+
+$id = (int)($_POST['id'] ?? 0);
+if ($id > 0) {
+    getDB()->prepare("DELETE FROM basureros WHERE id = ?")->execute([$id]);
+}
+
+
+    auditar('eliminó', 'basureros', $id);
+    header('Location: basureros.php');
+exit;

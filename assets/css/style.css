@@ -1,0 +1,255 @@
+/* =====================================================================
+   SIGEP · Parques MO — Estilos propios (dirección verde cálida)
+   ===================================================================== */
+
+:root {
+    --verde:        #3B6D11;   /* verde marca */
+    --verde-osc:    #27500A;   /* verde oscuro (texto sobre claro) */
+    --verde-claro:  #EAF3DE;   /* verde clarito (fondos de acento) */
+    --gris-fondo:   #F7F8F4;   /* fondo general */
+    --borde:        #E6E6E0;
+}
+
+body {
+    background-color: var(--gris-fondo);
+    color: #2C2C2A;
+}
+
+/* ---- Barra de navegación ---- */
+.nav-parques {
+    background-color: #fff;
+    border-bottom: 1px solid var(--borde);
+}
+.nav-parques .navbar-brand {
+    font-weight: 600;
+    color: #2C2C2A;
+}
+.brand-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: var(--verde);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+}
+.nav-parques .nav-link {
+    border-radius: 20px;
+    padding: 0.45rem 0.9rem !important;
+    color: #5F5E5A;
+    font-size: 0.95rem;
+    margin: 0 2px;
+}
+.nav-parques .nav-link:hover {
+    background: #F1F3EC;
+    color: var(--verde-osc);
+}
+.nav-parques .nav-link.active {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+    font-weight: 500;
+}
+
+/* ---- Avatar del usuario ---- */
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* ---- Botón verde ---- */
+.btn-verde {
+    background: var(--verde);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 0.45rem 1.1rem;
+}
+.btn-verde:hover {
+    background: var(--verde-osc);
+    color: #fff;
+}
+
+/* ---- Tarjetas ---- */
+.card {
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+}
+.stat-card {
+    border-radius: 14px;
+}
+.acento-verde {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+}
+
+/* ---- Píldoras de estado ---- */
+.pill {
+    font-size: 0.72rem;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+/* ---- Filtros tipo chip ---- */
+.chip {
+    font-size: 0.78rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    border: 1px solid var(--borde);
+    color: #5F5E5A;
+    background: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+.chip.activo {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+    border-color: var(--verde-claro);
+    font-weight: 500;
+}
+
+/* ---- Pantalla de login ---- */
+.login-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #EAF3DE 0%, #F7F8F4 60%);
+}
+.login-card {
+    background: #fff;
+    border-radius: 18px;
+    border: 1px solid var(--borde);
+    padding: 2.2rem;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 10px 30px rgba(39, 80, 10, 0.08);
+}
+.login-logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--verde);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+.login-card .form-control:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 0.2rem rgba(59, 109, 17, 0.15);
+}
+
+/* ---- Paginación en verde ---- */
+.pagination .page-link {
+    color: var(--verde-osc);
+    border-radius: 8px;
+    margin: 0 2px;
+    border: 1px solid var(--borde);
+}
+.pagination .page-item.active .page-link {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: #fff;
+}
+.pagination .page-link:hover {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+}
+
+/* ---- Menú desplegable de Módulos ---- */
+.nav-parques .dropdown-menu {
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.07);
+    padding: 6px;
+    margin-top: 6px;
+}
+.nav-parques .dropdown-item {
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: .95rem;
+    color: #3a3a38;
+}
+.nav-parques .dropdown-item:hover {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+}
+.nav-parques .dropdown-item.active {
+    background: var(--verde-claro);
+    color: var(--verde-osc);
+    font-weight: 500;
+}
+.nav-parques .dropdown-item i {
+    color: var(--verde);
+}
+/* Separar el avatar del menú */
+.nav-parques .navbar-nav {
+    gap: .15rem;
+}
+
+/* ---- Impresión (PDF) ---- */
+@media print {
+    /* Ocultar lo que no debe salir en el PDF */
+    .navbar,
+    .no-print,
+    form,
+    .chip,
+    .btn,
+    footer {
+        display: none !important;
+    }
+
+    /* Aprovechar toda la hoja */
+    body { background: #fff !important; }
+    .container, .container-fluid { max-width: 100% !important; padding: 0 !important; }
+    .card {
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    /* Que las tablas no se corten feo */
+    table { font-size: 11px; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; page-break-inside: avoid; }
+
+    /* Título del reporte solo al imprimir */
+    .titulo-print { display: block !important; }
+}
+.titulo-print { display: none; }
+
+/* Modo "solo gráficos": oculta tabla e indicadores */
+body.solo-graficos .ocultar-en-graficos { display: none !important; }
+
+/* ---- Impresión / PDF ---- */
+@media print {
+    .navbar, .no-print, form, .chip, .btn, footer { display: none !important; }
+    .card { border: 1px solid #ddd !important; box-shadow: none !important; break-inside: avoid; }
+    body { background: #fff !important; }
+    .titulo-print { display: block !important; margin-bottom: 1rem; }
+    a { text-decoration: none !important; color: #000 !important; }
+    /* Modo "solo gráficos": esconde indicadores y tabla */
+    body.solo-graficos .ocultar-en-graficos { display: none !important; }
+}
+.titulo-print { display: none; }
+
+/* Foto de perfil redonda en la barra */
+.avatar-img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--borde);
+}
